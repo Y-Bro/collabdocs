@@ -2,6 +2,8 @@
 
 The backend API for a collaborative document platform: users create workspaces, invite collaborators, write versioned documents, leave threaded comments and tag documents. A simplified, API-only Notion built with Django REST Framework and PostgreSQL.
 
+**Demo video:** [Watch on Google Drive](https://drive.google.com/file/d/1o8y8shQsMr_3dFHSjcTvPUcbumLaOCTc/view?usp=drive_link)
+
 ## Setup
 
 Requires Python 3.12+ and PostgreSQL.
